@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yorimichi-do.pages.dev/sitemap.xml
